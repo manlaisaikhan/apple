@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  height: 44px;
+  width: 100%;
+  background-color: #f5f5f7;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header img {
+  height: 20px;
+}
+
+.header button {
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: #1d1d1f;
+  cursor: pointer;
+}
+
+.text {
+  display: flex;
+  gap: 18px;
+}
+
+.header2 {
+  background: #fff;
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #1d1d1f;
+}
+
+.background {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.background img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero-section,
+.hero-section3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+}
+
+.Background-text,
+.part,
+.part3 {
+  font-size: clamp(32px, 6vw, 56px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.Background-text,
+.part {
+  color: white;
+}
+
+.part3 {
+  color: black;
+}
+
+.Background-text2,
+.part2,
+.part4 {
+  font-size: clamp(16px, 3vw, 22px);
+  font-weight: 400;
+}
+
+.Background-text2,
+.part2 {
+  color: white;
+}
+
+.part4 {
+  color: black;
+}
+
+.learnmore,
+.learnmore2,
+.learnmore3,
+.learnmore4,
+.learnmore5,
+.learnmore6,
+.shop {
+  display: flex;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.learnmore button,
+.learnmore2 button,
+.learnmore3 button,
+.learnmore4 button,
+.learnmore5 button,
+.learnmore6 button,
+.shop button {
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+.grid-item {
+  position: relative;
+  height: 580px;
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.grid-item > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* iPad Air card */
+
+.hero-section_img {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.part5 {
+  font-size: 18px;
+}
+
+.part6 {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.Vector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.vecwa {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.part7,
+.part8 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.part9 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.part10 {
+  font-size: 16px;
+}
+
+.logo,
+.logo2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.part11,
+.part12 {
+  text-align: center;
+  font-size: 15px;
+  max-width: 260px;
+}
+
+.scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 30px 0;
+}
+
+.scroll img {
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .text {
+    display: none;
+  }
+
+  .background {
+    height: 85vh;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-item {
+    height: 520px;
+  }
+
+  .Background-text,
+  .part,
+  .part3 {
+    font-size: 34px;
+  }
+
+  .Background-text2,
+  .part2,
+  .part4 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    gap: 14px;
+  }
+
+  .background {
+    height: 80vh;
+  }
+
+  .grid-item {
+    height: 480px;
+  }
+}
